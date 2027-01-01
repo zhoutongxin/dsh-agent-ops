@@ -1,0 +1,14 @@
+# Only the public plugin is intended for distribution.
+/*
+!/.gitignore
+!/README.md
+!/package.json
+!/cordis.patch.yml
+!/client/
+!/lib/
+/client/*
+/lib/*
+!/client/client.js
+!/lib/index.js
+!/lib/monitor.js
+!/lib/processes.js
