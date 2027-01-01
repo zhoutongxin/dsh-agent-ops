@@ -1,0 +1,34 @@
+{
+  "name": "dsh-agent-ops",
+  "version": "1.5.0",
+  "type": "module",
+  "private": true,
+  "description": "Coding 监控 · 在 DSH 中查看本机编码 CLI 在线情况、任务进度和已上报的 Token 用量",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "README.md",
+    "cordis.patch.yml",
+    "client/client.js",
+    "lib/index.js",
+    "lib/monitor.js",
+    "lib/processes.js"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  }
+}
